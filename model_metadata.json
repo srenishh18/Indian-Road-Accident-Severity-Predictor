@@ -1,0 +1,434 @@
+{
+  "numeric_cols": [
+    "Year",
+    "Number of Vehicles Involved",
+    "Number of Casualties",
+    "Number of Fatalities",
+    "Speed Limit (km/h)",
+    "Driver Age"
+  ],
+  "categorical_cols": [
+    "State Name",
+    "City Name",
+    "Month",
+    "Day of Week",
+    "Time of Day",
+    "Vehicle Type Involved",
+    "Weather Conditions",
+    "Road Type",
+    "Road Condition",
+    "Lighting Conditions",
+    "Traffic Control Presence",
+    "Driver Gender",
+    "Driver License Status",
+    "Alcohol Involvement",
+    "Accident Location Details"
+  ],
+  "target": "Accident Severity",
+  "best_params": {
+    "classifier__max_depth": 10,
+    "classifier__n_estimators": 100
+  },
+  "feature_importances": [
+    {
+      "feature": "Speed Limit (km/h)",
+      "importance": 0.03129350696462751
+    },
+    {
+      "feature": "Driver Age",
+      "importance": 0.03024805113059663
+    },
+    {
+      "feature": "Number of Vehicles Involved",
+      "importance": 0.023521913457216694
+    },
+    {
+      "feature": "Number of Casualties",
+      "importance": 0.01847250460480564
+    },
+    {
+      "feature": "Number of Fatalities",
+      "importance": 0.01789129624098691
+    },
+    {
+      "feature": "Year",
+      "importance": 0.017231287522155456
+    },
+    {
+      "feature": "Vehicle Type Involved_Cycle",
+      "importance": 0.010719563592875715
+    },
+    {
+      "feature": "Road Condition_Dry",
+      "importance": 0.010379439901485972
+    },
+    {
+      "feature": "Driver License Status_Unknown",
+      "importance": 0.010092174962461455
+    },
+    {
+      "feature": "Driver License Status_Valid",
+      "importance": 0.009820182911309842
+    },
+    {
+      "feature": "Driver License Status_Expired",
+      "importance": 0.009375014717581152
+    },
+    {
+      "feature": "Weather Conditions_Foggy",
+      "importance": 0.00934285334098092
+    },
+    {
+      "feature": "Vehicle Type Involved_Bus",
+      "importance": 0.009313588627033673
+    },
+    {
+      "feature": "Road Type_Urban Road",
+      "importance": 0.00804790567252962
+    },
+    {
+      "feature": "Traffic Control Presence_Police Checkpost",
+      "importance": 0.00780153488584584
+    },
+    {
+      "feature": "Month_November",
+      "importance": 0.007770572343876574
+    },
+    {
+      "feature": "Driver Gender_Male",
+      "importance": 0.007748147637529202
+    },
+    {
+      "feature": "Traffic Control Presence_Unknown",
+      "importance": 0.007699236654874874
+    },
+    {
+      "feature": "Day of Week_Tuesday",
+      "importance": 0.00714993433053151
+    },
+    {
+      "feature": "Road Type_State Highway",
+      "importance": 0.007058001798332037
+    },
+    {
+      "feature": "City Name_Unknown",
+      "importance": 0.006912571748482032
+    },
+    {
+      "feature": "City Name_Varanasi",
+      "importance": 0.0068084841297112704
+    },
+    {
+      "feature": "Alcohol Involvement_Yes",
+      "importance": 0.006728619837833377
+    },
+    {
+      "feature": "Weather Conditions_Rainy",
+      "importance": 0.0066216989970505555
+    },
+    {
+      "feature": "Driver Gender_Female",
+      "importance": 0.006615178829536559
+    },
+    {
+      "feature": "Weather Conditions_Hazy",
+      "importance": 0.00659254984738986
+    },
+    {
+      "feature": "City Name_Visakhapatnam",
+      "importance": 0.006542750067181522
+    },
+    {
+      "feature": "Road Type_Village Road",
+      "importance": 0.006520656612136716
+    },
+    {
+      "feature": "Weather Conditions_Stormy",
+      "importance": 0.006500306970801801
+    },
+    {
+      "feature": "Road Condition_Under Construction",
+      "importance": 0.006461105292029376
+    },
+    {
+      "feature": "Traffic Control Presence_Signs",
+      "importance": 0.00644602405426466
+    },
+    {
+      "feature": "Lighting Conditions_Dark",
+      "importance": 0.006369195136828423
+    },
+    {
+      "feature": "Lighting Conditions_Dawn",
+      "importance": 0.0062588129573320815
+    },
+    {
+      "feature": "Alcohol Involvement_No",
+      "importance": 0.006200078964246261
+    },
+    {
+      "feature": "Month_February",
+      "importance": 0.006043526041507754
+    },
+    {
+      "feature": "Road Type_National Highway",
+      "importance": 0.006025593434890551
+    },
+    {
+      "feature": "Vehicle Type Involved_Truck",
+      "importance": 0.006004384741041199
+    },
+    {
+      "feature": "Month_September",
+      "importance": 0.0057880511078069775
+    },
+    {
+      "feature": "Road Condition_Wet",
+      "importance": 0.00569761765022125
+    },
+    {
+      "feature": "Road Condition_Damaged",
+      "importance": 0.0056893750213303715
+    },
+    {
+      "feature": "Accident Location Details_Bridge",
+      "importance": 0.005620410091111736
+    },
+    {
+      "feature": "Vehicle Type Involved_Auto-Rickshaw",
+      "importance": 0.005504465294292073
+    },
+    {
+      "feature": "Day of Week_Friday",
+      "importance": 0.005470940281876521
+    },
+    {
+      "feature": "Accident Location Details_Intersection",
+      "importance": 0.005449643040888286
+    },
+    {
+      "feature": "Traffic Control Presence_Signals",
+      "importance": 0.005422740499537508
+    },
+    {
+      "feature": "Day of Week_Thursday",
+      "importance": 0.0053290287976135485
+    },
+    {
+      "feature": "Accident Location Details_Straight Road",
+      "importance": 0.005175167559109903
+    },
+    {
+      "feature": "Day of Week_Saturday",
+      "importance": 0.0051585631918990805
+    },
+    {
+      "feature": "Lighting Conditions_Daylight",
+      "importance": 0.005144793592671726
+    },
+    {
+      "feature": "Month_May",
+      "importance": 0.0051123670492371
+    },
+    {
+      "feature": "State Name_Odisha",
+      "importance": 0.0049736281116894545
+    },
+    {
+      "feature": "State Name_Kerala",
+      "importance": 0.004953921817514468
+    },
+    {
+      "feature": "City Name_Kanpur",
+      "importance": 0.004838533262895211
+    },
+    {
+      "feature": "Month_June",
+      "importance": 0.004825933004412082
+    },
+    {
+      "feature": "Lighting Conditions_Dusk",
+      "importance": 0.0046439152118376535
+    },
+    {
+      "feature": "Day of Week_Sunday",
+      "importance": 0.004598024120691803
+    },
+    {
+      "feature": "Vehicle Type Involved_Two-Wheeler",
+      "importance": 0.004548835513556309
+    },
+    {
+      "feature": "State Name_Assam",
+      "importance": 0.004461425543408583
+    },
+    {
+      "feature": "Accident Location Details_Curve",
+      "importance": 0.004374723809004532
+    },
+    {
+      "feature": "State Name_Puducherry",
+      "importance": 0.004283688689301093
+    },
+    {
+      "feature": "Vehicle Type Involved_Pedestrian",
+      "importance": 0.004266667377987098
+    },
+    {
+      "feature": "Month_December",
+      "importance": 0.004174327541490425
+    },
+    {
+      "feature": "Day of Week_Wednesday",
+      "importance": 0.004123620567566257
+    },
+    {
+      "feature": "Month_March",
+      "importance": 0.004119898636668575
+    },
+    {
+      "feature": "Day of Week_Monday",
+      "importance": 0.004097502745254878
+    },
+    {
+      "feature": "Month_April",
+      "importance": 0.004068850427690978
+    },
+    {
+      "feature": "Time of Day_7:15",
+      "importance": 0.004053535019745917
+    },
+    {
+      "feature": "Time of Day_3:43",
+      "importance": 0.003941924289882709
+    },
+    {
+      "feature": "Month_October",
+      "importance": 0.003883763447389378
+    },
+    {
+      "feature": "Weather Conditions_Clear",
+      "importance": 0.0038036966471764583
+    },
+    {
+      "feature": "State Name_Himachal Pradesh",
+      "importance": 0.0036811175271466413
+    },
+    {
+      "feature": "City Name_Coimbatore",
+      "importance": 0.0036395876122278666
+    },
+    {
+      "feature": "City Name_Nagpur",
+      "importance": 0.0036276016342598216
+    },
+    {
+      "feature": "State Name_Tamil Nadu",
+      "importance": 0.003311514050980681
+    },
+    {
+      "feature": "State Name_Chandigarh",
+      "importance": 0.003270457177385555
+    },
+    {
+      "feature": "City Name_Dwarka",
+      "importance": 0.0032668349784427827
+    },
+    {
+      "feature": "Month_July",
+      "importance": 0.0032415566696441956
+    },
+    {
+      "feature": "State Name_Karnataka",
+      "importance": 0.003096091644134283
+    },
+    {
+      "feature": "Month_January",
+      "importance": 0.0030664597942476612
+    },
+    {
+      "feature": "City Name_Lucknow",
+      "importance": 0.0029624834015066557
+    },
+    {
+      "feature": "City Name_Bangalore",
+      "importance": 0.002859747137398668
+    },
+    {
+      "feature": "Vehicle Type Involved_Car",
+      "importance": 0.0028391063627592685
+    },
+    {
+      "feature": "State Name_Haryana",
+      "importance": 0.002809236101432465
+    },
+    {
+      "feature": "Time of Day_12:26",
+      "importance": 0.002801610755865015
+    },
+    {
+      "feature": "Time of Day_13:38",
+      "importance": 0.002782576821581829
+    },
+    {
+      "feature": "State Name_Chhattisgarh",
+      "importance": 0.002707959345904555
+    },
+    {
+      "feature": "Time of Day_21:52",
+      "importance": 0.0027054966952256886
+    },
+    {
+      "feature": "State Name_Delhi",
+      "importance": 0.0026541883922259696
+    },
+    {
+      "feature": "City Name_Rohini",
+      "importance": 0.0025863964870309892
+    },
+    {
+      "feature": "State Name_Uttarakhand",
+      "importance": 0.0025832930731556135
+    },
+    {
+      "feature": "Month_August",
+      "importance": 0.0025334492188366186
+    },
+    {
+      "feature": "Time of Day_11:29",
+      "importance": 0.00247925641156251
+    },
+    {
+      "feature": "Time of Day_11:27",
+      "importance": 0.0024239469393541905
+    },
+    {
+      "feature": "Time of Day_15:22",
+      "importance": 0.0024053248833230895
+    },
+    {
+      "feature": "Time of Day_17:55",
+      "importance": 0.002379213832446633
+    },
+    {
+      "feature": "Time of Day_19:9",
+      "importance": 0.0023745563160702267
+    },
+    {
+      "feature": "State Name_West Bengal",
+      "importance": 0.0023345340035234915
+    },
+    {
+      "feature": "State Name_Sikkim",
+      "importance": 0.0023147140617084897
+    },
+    {
+      "feature": "State Name_Meghalaya",
+      "importance": 0.0023107483439718185
+    },
+    {
+      "feature": "Time of Day_16:38",
+      "importance": 0.0023038014422121257
+    }
+  ]
+}
